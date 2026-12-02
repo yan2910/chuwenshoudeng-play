@@ -1,0 +1,65 @@
+{
+  "method": "两段背景音乐由用户提供并直接复制，保留原始音频；走动、灯灭、灯亮等音效沿用本地数字合成版本。",
+  "generator": "client/scripts/generate-audio.py（仅原始合成音效及已归档旧配乐；不代表当前背景音乐来源）",
+  "tracks": [
+    {
+      "file": "bgm-calm.wav",
+      "name": "Rustic Stream",
+      "title": "Rustic Stream",
+      "source": "Rustic Stream.wav",
+      "provenance": "用户提供，原文件直接复制",
+      "seconds": 174.41066666666666,
+      "sampleRate": 48000,
+      "channels": 2,
+      "bitsPerSample": 16,
+      "loop": true,
+      "sha256": "7b89369ed65aead4c432bfbe85e877b293c3cf3e1fbd5971ed9fa1d4313b0eb5"
+    },
+    {
+      "file": "bgm-guard.wav",
+      "name": "Deep Low-Frequency Nighttime Suspense",
+      "title": "Deep Low-Frequency Nighttime Suspense",
+      "source": "Deep Low-Frequency Nighttime Suspense.wav",
+      "provenance": "用户提供，原文件直接复制",
+      "seconds": 102.35733333333333,
+      "sampleRate": 48000,
+      "channels": 2,
+      "bitsPerSample": 16,
+      "loop": true,
+      "sha256": "91af04b79c692f8eac44af04b9bd8e2a997017196f9534b201fb47eea23df562"
+    },
+    {
+      "file": "step.wav",
+      "name": "03_走动_轻脚步",
+      "seconds": 0.19,
+      "sampleRate": 44100,
+      "channels": 2,
+      "loop": false,
+      "peak": 0.52,
+      "rms": 0.082,
+      "boundaryDelta": 2e-06
+    },
+    {
+      "file": "light-off.wav",
+      "name": "04_灯灭_风吹熄火",
+      "seconds": 0.57,
+      "sampleRate": 44100,
+      "channels": 2,
+      "loop": false,
+      "peak": 0.6,
+      "rms": 0.0991,
+      "boundaryDelta": 0.0
+    },
+    {
+      "file": "light-on.wav",
+      "name": "05_灯亮_点火轻鸣",
+      "seconds": 0.95,
+      "sampleRate": 44100,
+      "channels": 2,
+      "loop": false,
+      "peak": 0.4076,
+      "rms": 0.0986,
+      "boundaryDelta": 0.002214
+    }
+  ]
+}

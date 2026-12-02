@@ -1,0 +1,95 @@
+{
+  "method": "本地数字合成的材质音效；无外部录音或模型 API；不生成或覆盖背景音乐。",
+  "tracks": [
+    {
+      "file": "dice-roll.wav",
+      "name": "01_骰子_滚动碰撞",
+      "seconds": 0.48,
+      "loop": false,
+      "sampleRate": 44100,
+      "channels": 2,
+      "peak": 0.65,
+      "boundaryDelta": 0.0
+    },
+    {
+      "file": "bamboo-open.wav",
+      "name": "02_竹简_展开",
+      "seconds": 0.56,
+      "loop": false,
+      "sampleRate": 44100,
+      "channels": 2,
+      "peak": 0.588,
+      "boundaryDelta": 0.0
+    },
+    {
+      "file": "bamboo-close.wav",
+      "name": "03_竹简_收卷",
+      "seconds": 0.38,
+      "loop": false,
+      "sampleRate": 44100,
+      "channels": 2,
+      "peak": 0.6456,
+      "boundaryDelta": 0.0
+    },
+    {
+      "file": "grind.wav",
+      "name": "04_捣药_钝击研磨循环",
+      "seconds": 0.43,
+      "loop": true,
+      "sampleRate": 44100,
+      "channels": 2,
+      "peak": 0.65,
+      "boundaryDelta": 0.00511
+    },
+    {
+      "file": "boil.wav",
+      "name": "05_煎药_轻沸循环",
+      "seconds": 2.8,
+      "loop": true,
+      "sampleRate": 44100,
+      "channels": 2,
+      "peak": 0.4557,
+      "boundaryDelta": 0.009215
+    },
+    {
+      "file": "lantern-frame.wav",
+      "name": "06_制灯_扎竹架",
+      "seconds": 0.65,
+      "loop": false,
+      "sampleRate": 44100,
+      "channels": 2,
+      "peak": 0.65,
+      "boundaryDelta": 0.0
+    },
+    {
+      "file": "lantern-paste.wav",
+      "name": "07_制灯_刷浆糊",
+      "seconds": 0.65,
+      "loop": false,
+      "sampleRate": 44100,
+      "channels": 2,
+      "peak": 0.5581,
+      "boundaryDelta": 0.0
+    },
+    {
+      "file": "lantern-paper.wav",
+      "name": "08_制灯_贴纸抚平",
+      "seconds": 0.68,
+      "loop": false,
+      "sampleRate": 44100,
+      "channels": 2,
+      "peak": 0.6364,
+      "boundaryDelta": 0.0
+    },
+    {
+      "file": "lantern-ignite.wav",
+      "name": "09_制灯_灯芯点燃",
+      "seconds": 0.82,
+      "loop": false,
+      "sampleRate": 44100,
+      "channels": 2,
+      "peak": 0.65,
+      "boundaryDelta": 0.0
+    }
+  ]
+}
